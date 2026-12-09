@@ -6,7 +6,9 @@
 
 <https://dorlen630.github.io/my-log/>
 
-Gitee 只存放源码，网页由 GitHub Pages 发布。每次推送到 Gitee 后，GitHub 侧会自动同步（约 30 分钟内生效，也可以在 GitHub 的 Actions 页面手动触发）。
+源码在 Gitee 和 GitHub 各存一份，每次更新同时推送到两边。网页由 GitHub Pages 发布，推送后约 1 分钟自动重建。
+
+Gitee 仓库本身不提供网页托管（Pages 服务已下线），线上访问请用上面的地址。
 
 ## 目录
 
