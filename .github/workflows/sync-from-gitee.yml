@@ -1,0 +1,32 @@
+name: sync-from-gitee
+
+# 把 Gitee 仓库的 master 分支镜像到本仓库，Pages 随之重新构建。
+# 想立刻同步：Actions -> sync-from-gitee -> Run workflow。
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-from-gitee
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 从 Gitee 拉取并覆盖本仓库
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          rm -rf src
+          git clone --depth 1 https://gitee.com/dorlen/my-log.git src
+          cd src
+          git remote add mirror "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force mirror HEAD:refs/heads/master
