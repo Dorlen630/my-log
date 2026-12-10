@@ -27,6 +27,16 @@
   <li>卡点三 · 网页上找不到自己递送上去的文件：推送的时候我只写了文件名，没有给出完整的本地仓库地址，所以推的根本不是那个仓库。改成完整的本地仓库地址之后，网页上就能看到文件了。</li>
   <li>卡点四 · 提交上去是空的：我漏了一条命令。正常是两条，先用 <code>git add</code> 把文件放进缓存区，再用 <code>git commit</code> 打包；我只做了后面那条，缓存区是空的，等于让电脑打包了一个空箱子。</li>
 </ul>
+<h2>截图记录</h2>
+<ul>
+  <li>图一：配置提交身份时，我在命令后面多打了一个 &lt;br&gt;，bash 直接报 <code>syntax error near unexpected token `newline`</code>。</li>
+</ul>
+<p><img src="images/git-config-error.png" alt="git config 时多打了 br，bash 报 syntax error"></p>
+<ul>
+  <li>这就是历尽千辛万苦推上去的第一个页面，我的「毛坯房」：一个标题加三行字，没有任何样式。</li>
+  <li>它的内容后来并进了 <a href="0.html">0：个人简介</a>，这个文件已经删掉，所以留一张图在这里。</li>
+</ul>
+<p><img src="images/first-page.png" alt="第一个手写 HTML 页面，只有标题和三行文字"></p>
 <h2>操作记录</h2>
 <ul>
   <li><code>git config --global user.name</code> / <code>git config --global user.email</code>：配置提交身份</li>
