@@ -15,3 +15,8 @@ a {
 a:visited {
   color: #663399;
 }
+/* 唯一一条非颜色规则：让插图在窄屏上不撑破版式 */
+img {
+  max-width: 100%;
+  height: auto;
+}
