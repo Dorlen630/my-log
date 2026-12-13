@@ -18,8 +18,9 @@ Gitee 仓库本身不提供网页托管（Pages 服务已下线），线上访�
 - [3：3D设计](https://dorlen630.github.io/my-log/3.html)
 - [4：3D打印](https://dorlen630.github.io/my-log/4.html)
 - [5：电子焊接](https://dorlen630.github.io/my-log/5.html)
+- [6：C语言入门](https://dorlen630.github.io/my-log/6.html)
 
-后续条目按课程顺序陆续补充：6 C 语言入门、7 嵌入式计算、8 电机项目、9 中期创客项目、10 PCB 设计、11 半导体制造工艺讲座和企业参观、12 激光切割、13 期末创新项目。
+后续条目按课程顺序陆续补充：7 嵌入式计算、8 电机项目、9 中期创客项目、10 PCB 设计、11 半导体制造工艺讲座和企业参观、12 激光切割、13 期末创新项目。
 
 ## 本地查看
 
