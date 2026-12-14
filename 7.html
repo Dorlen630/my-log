@@ -17,6 +17,7 @@
   <li>日期：11.11 – 11.19</li>
   <li>要点：板子是 LOLIN S2 MINI（ESP32-S2），用 Arduino IDE 写。点灯、按键、PWM、串口、WiFi、电机——说到底都是在读一个引脚、或者写一个引脚。</li>
   <li>关键词：Arduino IDE、ESP32-S2、点灯、PWM、串口、WiFi WebServer、步进电机、舵机</li>
+  <li>心得：感觉这个一步步引导我从简单的开始一步步了解 ESP32 芯片的运作和功能，很有成就感！</li>
 </ul>
 <h2>先把环境搭起来</h2>
 <ul>
@@ -24,6 +25,7 @@
   <li>第一次打开 IDE，它自动下载了点什么，然后弹出驱动安装窗口——我第一反应是“这是病毒吗”，其实只是 Windows 在装 USB 转串口的驱动。</li>
   <li>右下角一直显示 <code>No board selected</code>：开发板和端口都没选对；而 “Arduino ESP32 Boards” 和 “esp32 by Espressif Systems” 这两套包长得像、来源不同，很容易混。</li>
 </ul>
+<p><img src="images/esp32-board.jpg" alt="LOLIN S2 Mini 开发板，两侧印着引脚编号"></p>
 <h2>从点灯开始（E1–E3）</h2>
 <ul>
   <li>第一个程序是点灯，接着是按键控制——板子上自带一个 0 号按钮，我担心借它来用会干扰它原本的功能。</li>
@@ -47,13 +49,15 @@
 <h2>步进电机（E7）</h2>
 <ul>
   <li>用老师给的驱动代码：<code>DIR</code> 控方向、<code>STEP</code> 发脉冲、<code>SLP</code>/<code>RST</code> 必须拉高、<code>EN</code> 拉低才使能。</li>
-  <li>实测现象是“按一下 RESET 才转一下，每次只转一点点”——典型的是驱动器的睡眠/使能脚没拉对，输出其实根本没打开。</li>
-  <li>这一节先放一放，转去做最后一个：WiFi 控制舵机。</li>
+  <li>实测现象是“按一下 RESET 才转一下，每次只转一点点”。当时先把它放了一放，转去做最后一个舵机。</li>
+  <li>后来询问老师，得到的答复是这个问题不大，不是程序的问题——调整接线就好了。</li>
 </ul>
 <h2>WiFi 控制舵机</h2>
 <ul>
   <li>舵机只能转 180 度，所以角度映射要先把范围卡准。</li>
-  <li>上传时先后撞到两个错：<code>This chip is ESP32-S2, not ESP32-S3</code>（开发板型号选错）、<code>Could not open COM7</code>（端口被占用）。</li>
+  <li>上传时先后撞到两个错：<code>This chip is ESP32-S2, not ESP32-S3</code>（开发板型号选错），以及 <code>Could not open COM7</code>。</li>
+  <li>后面那个折腾了很久，最后发现是重复了很多次的同一个错误：串口监视器一直开着，端口被它占住了。</li>
 </ul>
+<p><img src="images/upload-error.jpg" alt="上传失败，提示 PermissionError 13 端口无法配置"></p>
 </body>
 </html>
