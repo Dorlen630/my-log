@@ -60,8 +60,8 @@ body{
   font-size:10.5px;letter-spacing:.1em;line-height:1.4;transform:rotate(9deg);
   background:rgba(255,255,255,.4);
 }
-.arrow{position:absolute;left:44%;top:530px;transform:rotate(12deg);color:var(--ink);opacity:.75}
-.squig{position:absolute;left:0;right:0;top:650px;height:40px;opacity:.55}
+.arrow{position:absolute;left:48%;top:318px;transform:rotate(38deg);color:var(--ink);opacity:.55}
+.squig{display:block;width:100%;height:26px;margin:26px 0 0;opacity:.5}
 
 /* 目录 */
 .section-head{
@@ -93,21 +93,21 @@ body{
 
 @media(max-width:900px){
   .hero{height:auto;padding-bottom:20px}
-  .word,.lead,.ph,.badge,.arrow,.squig{position:static;width:auto}
+  .word,.lead,.ph,.badge{position:static;width:auto}
   .w1,.w2,.w3{display:block;margin:6px 0;transform:none;font-size:44px;-webkit-text-stroke:0;color:var(--ink);white-space:normal}
   .w3{color:var(--red);font-size:26px}
   .lead{width:auto;margin:14px 0 20px}
-  .ph{width:46%;height:auto;display:inline-block;margin:8px 2%;padding:7px 7px 26px;transform:rotate(-2deg)}
-  .ph img{height:140px}
+  .ph{width:100%;height:auto;display:block;margin:16px 0;padding:8px 8px 30px;transform:rotate(-1.5deg)}
+  .ph img{width:100%;height:auto}
   .clip{width:20px;height:64px;top:-22px;left:14px}
   .badge{display:none}
+  .arrow,.squig{display:none}
   .cards{grid-template-columns:1fr 1fr;gap:18px}
   .cards li{transform:none}
 }
 @media(max-width:560px){
   .wrap{padding:22px 18px 70px}
   .cards{grid-template-columns:1fr}
-  .ph{width:47%}
 }
 
 /* ---------- 光标：浅蓝四芒星 ---------- */
