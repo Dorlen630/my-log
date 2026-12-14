@@ -11,12 +11,13 @@
 <ul>
   <li><a href="index.html">返回首页</a></li>
   <li><a href="6.html">上一条：6：C语言入门</a></li>
+  <li><a href="8.html">下一条：8：电机项目</a></li>
 </ul>
 <h2>7：嵌入式计算</h2>
 <ul>
   <li>日期：11.11 – 11.19</li>
   <li>要点：板子是 LOLIN S2 MINI（ESP32-S2），用 Arduino IDE 写。点灯、按键、PWM、串口、WiFi、电机——说到底都是在读一个引脚、或者写一个引脚。</li>
-  <li>关键词：Arduino IDE、ESP32-S2、点灯、PWM、串口、WiFi WebServer、步进电机、舵机</li>
+  <li>关键词：Arduino IDE、ESP32-S2、点灯、PWM、串口、WiFi WebServer、舵机</li>
   <li>心得：感觉这个一步步引导我从简单的开始一步步了解 ESP32 芯片的运作和功能，很有成就感！</li>
 </ul>
 <h2>先把环境搭起来</h2>
@@ -45,12 +46,6 @@
 <h2>WiFi 点灯（E6）</h2>
 <ul>
   <li>让板子连上 WiFi 跑一个 WebServer，用浏览器点网页上的按钮来控制灯。</li>
-</ul>
-<h2>步进电机（E7）</h2>
-<ul>
-  <li>用老师给的驱动代码：<code>DIR</code> 控方向、<code>STEP</code> 发脉冲、<code>SLP</code>/<code>RST</code> 必须拉高、<code>EN</code> 拉低才使能。</li>
-  <li>实测现象是“按一下 RESET 才转一下，每次只转一点点”。当时先把它放了一放，转去做最后一个舵机。</li>
-  <li>后来询问老师，得到的答复是这个问题不大，不是程序的问题——调整接线就好了。</li>
 </ul>
 <h2>WiFi 控制舵机</h2>
 <ul>
