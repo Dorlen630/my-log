@@ -22,8 +22,9 @@ Gitee 仓库本身不提供网页托管（Pages 服务已下线），线上访�
 - [7：嵌入式计算](https://dorlen630.github.io/my-log/7.html)
 - [8：电机项目](https://dorlen630.github.io/my-log/8.html)
 - [9：中期创客项目](https://dorlen630.github.io/my-log/9.html)
+- [10：PCB设计](https://dorlen630.github.io/my-log/10.html)
 
-后续条目按课程顺序陆续补充：10 PCB 设计、11 半导体制造工艺讲座和企业参观、12 激光切割、13 期末创新项目。
+后续条目按课程顺序陆续补充：11 半导体制造工艺讲座和企业参观、12 激光切割、13 期末创新项目。
 
 ## 本地查看
 
