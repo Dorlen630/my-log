@@ -124,14 +124,3 @@ html.fx-on, html.fx-on * { cursor: none !important; }
 .cur-star.is-hot { width: 30px; height: 30px; opacity: 1; }
 .cur-star.is-hot path { fill: #5fb0e8; }
 @media (pointer: coarse) { .cur-star { display: none; } }
-/* 星尘拖尾 */
-.cur-trail {
-  position: fixed; left: 0; top: 0; z-index: 9998; pointer-events: none;
-  width: 10px; height: 10px; opacity: 0;
-  will-change: transform, opacity;
-  transition: opacity .62s ease-out, transform .62s ease-out;
-  filter: drop-shadow(0 0 2px rgba(134,197,239,.5));
-}
-.cur-trail svg { display: block; width: 100%; height: 100%; }
-.cur-trail path { fill: #a8d8f5; }
-@media (pointer: coarse) { .cur-trail { display: none; } }
