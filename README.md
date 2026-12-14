@@ -2,9 +2,14 @@
 
 黄衍瑜 · 大功率半导体科学与工程 半导体02班
 
-## 在线浏览
+## 👉 在线浏览（看这个）
 
-<https://dorlen630.github.io/my-log/>
+**<https://dorlen630.github.io/my-log/>**
+
+> 这个仓库里的 `.html` 是源码，在 Gitee / GitHub 的网页上点开只会显示代码文本，不会渲染成网页。
+> 想看真正的样子（拼贴版式、照片、鼠标光标效果），请打开上面那个网址。
+
+## 说明
 
 源码在 Gitee 和 GitHub 各存一份，每次更新同时推送到两边。网页由 GitHub Pages 发布，推送后约 1 分钟自动重建。
 
@@ -29,10 +34,11 @@ Gitee 仓库本身不提供网页托管（Pages 服务已下线），线上访�
 
 ## 本地查看
 
-双击 `index.html` 即可，无需服务器。
+双击 `index.html` 即可，无需服务器。鼠标光标效果在本地同样生效。
 
 ## 文件说明
 
-- `index.html`：首页，条目列表
-- `0.html` … `13.html`：每一条日志一个页面
-- `style.css`：全站样式
+- `index.html`：首页（拼贴版，用 `home.css`）
+- `0.html` … `11.html`：每一条日志一个页面（用 `style.css`）
+- `fx.js`：首页的鼠标光标效果，纯原生 JS，无第三方库
+- `images/`、`media/`：图片与视频
