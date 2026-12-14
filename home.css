@@ -109,3 +109,18 @@ body{
   .cards{grid-template-columns:1fr}
   .ph{width:47%}
 }
+
+/* ---------- 光标：浅蓝四芒星 ---------- */
+html.fx-on, html.fx-on * { cursor: none !important; }
+.cur-star {
+  position: fixed; left: 0; top: 0; z-index: 9999; pointer-events: none;
+  width: 19px; height: 19px; will-change: transform;
+  transition: width .2s ease, height .2s ease, opacity .2s ease;
+  opacity: .95;
+  filter: drop-shadow(0 1px 2px rgba(20,19,15,.18));
+}
+.cur-star svg { display: block; width: 100%; height: 100%; }
+.cur-star path { fill: #86c5ef; }
+.cur-star.is-hot { width: 30px; height: 30px; opacity: 1; }
+.cur-star.is-hot path { fill: #5fb0e8; }
+@media (pointer: coarse) { .cur-star { display: none; } }
